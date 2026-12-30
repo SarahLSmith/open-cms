@@ -63,11 +63,11 @@ def _allowed_projects() -> dict:
     return projects
 
 
-def _case_form_options():
-    """Choice lists shared by the create form and the case detail page."""
+def _case_form_options() -> dict:
+    """Options shared by the new case form and the case page."""
     return {
-        # TODO(#11): map each value in CHOICES to its label here, and send all labels as "project_labels"
-        "projects": Project.LABELS,
+        "projects": _allowed_projects(),
+        "project_labels": Project.LABELS,
         "ethnicities": ETHNICITY_CHOICES,
         "consent_options": ConsentStatus.LABELS,
         "risk_options": RiskRating.LABELS,
