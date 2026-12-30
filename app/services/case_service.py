@@ -254,12 +254,14 @@ class CaseService:
 
         The what3words location, identifier and created_at remain immutable.
         A field passed as None is left unchanged; an empty string clears it.
+        A case can keep a project that is no longer offered, but not change to one.
         """
-        # TODO(#11): skip the project check if it hasn't changed, so "Settled (old)" cases (saved as "settled") can be edited
+        # None skips the check, so old cases can keep "settled".
+        project_to_check = project if project != case.project else None
         error = self._validate_choices(
             consent_status=consent_status or None,
             risk_rating=risk_rating or None,
-            project=project or None,
+            project=project_to_check,
             ethnicity=ethnicity or None,
         )
         if error:
