@@ -72,7 +72,7 @@ Useful details include:
 - physical description
 - case note
 
-3. Choose the `Project`: `Core`, `Settled` or `EU`.
+3. Choose the `Project`: `Core`, `Settled – Hotels`, `Settled – Temp accommodation` or `EU`.
 4. The `Allocated key worker` starts as you. Change it from the list if the case is going to someone else.
 5. Open `Personal details` for date of birth, gender, ethnicity, description, other contact details (for example an email or a family member's phone number) and National Insurance number.
 6. Open `Consent & risk` for consent, risk rating, risk notes, an optional image, and current situation.
