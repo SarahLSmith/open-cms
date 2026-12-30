@@ -15,6 +15,8 @@ class CaseCategory:
 class Project:
     """Projects a case can belong to.
 
+    This is the one source for project names. Change them here and every page follows.
+
     CHOICES are the projects people can pick. LABELS are the names people see,
     including "Settled (old)" for cases saved before it was split in two.
     """
