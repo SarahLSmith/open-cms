@@ -130,11 +130,11 @@ def active_cases() -> str:
 
 @cases_bp.route("/cases/review")
 @login_required
-def review_cases():
+def review_cases() -> str:
     """Cases holding transcribed notes that still need a human check."""
     return render_template(
         "cases/case_list.html",
-        # TODO(#11): send all labels as "project_labels"
+        project_labels=Project.LABELS,
         heading="Cases to review",
         blurb="These cases have a voice-note transcript nobody has checked yet.",
         cases=case_service.get_cases_needing_review(),
