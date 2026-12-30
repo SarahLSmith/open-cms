@@ -116,11 +116,11 @@ def list_cases() -> str:
 
 @cases_bp.route("/cases")
 @login_required
-def active_cases():
+def active_cases() -> str:
     """Every active case."""
     return render_template(
         "cases/case_list.html",
-        # TODO(#11): send all labels as "project_labels"
+        project_labels=Project.LABELS,
         heading="Active cases",
         blurb="Everyone currently on the team's books.",
         cases=case_service.get_cases_for_user(current_user.id),
