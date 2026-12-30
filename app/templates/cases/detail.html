@@ -14,9 +14,8 @@
         </div>
         <div class="flex flex-wrap gap-2">
             {% if case.project %}
-            {# TODO(#11): use project_labels so old cases show "Settled (old)" #}
             <span class="rounded-full bg-brand-50 px-3 py-1 text-xs font-medium text-brand-700">
-                {{ projects.get(case.project, case.project) }}
+                {{ project_labels.get(case.project, case.project) }}
             </span>
             {% endif %}
             <span class="rounded-full px-3 py-1 text-xs font-medium
