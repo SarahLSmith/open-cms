@@ -23,4 +23,5 @@ casework can contribute to case history and reporting.
 ### Project
 
 The Simon on the Streets programme recorded on a **Case**. The current choices
-are Core, Settled and EU.
+are Core, Settled – Hotels, Settled – Temp accommodation and EU. Cases saved
+before Settled was split show "Settled (old)" until someone changes them.
