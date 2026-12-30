@@ -55,6 +55,14 @@ def _record_access(action, case_id=None, resource=None):
         current_app.logger.exception("Failed to record access log entry")
 
 
+def _allowed_projects() -> dict:
+    """Match each project a case can be given to the label people see."""
+    projects = {}
+    for project in Project.CHOICES:
+        projects[project] = Project.LABELS[project]
+    return projects
+
+
 def _case_form_options():
     """Choice lists shared by the create form and the case detail page."""
     return {
