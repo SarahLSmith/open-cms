@@ -227,8 +227,7 @@ DEMO_CASE_DEFINITIONS = [
         "physical_description": "Often meets near the library steps.",
         "location_w3w": "library.steps.demo",
         "category": "client",
-        # TODO(#11): change to "settled-hotels", and current_situation below to "hotel"
-        "project": "settled",
+        "project": "settled-hotels",
         "ethnicity": "Mixed or multiple ethnic groups",
         "location_address": "Room 4, Demo Hostel, Station Road",
         "ni_number": "QQ234567C",
