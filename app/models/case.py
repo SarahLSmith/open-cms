@@ -26,8 +26,7 @@ class Project:
     # Shortened because the project column only holds 20 characters.
     SETTLED_TEMP = "settled-temp"
 
-    # TODO(#11): offer only Core, Settled – Hotels, Settled – Temp accommodation and EU
-    CHOICES = [CORE, SETTLED, EU, SETTLED_HOTELS, SETTLED_TEMP]
+    CHOICES = [CORE, SETTLED_HOTELS, SETTLED_TEMP, EU]
     LABELS = {
         CORE: "Core",
         SETTLED: "Settled (old)",
